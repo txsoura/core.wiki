@@ -256,4 +256,4 @@ class UserRepository extends CoreRepository
     protected $allow_between_values = array();
 }
 ```
-*P.S:* See the usage of query params filter in [Query Params]()
+*P.S:* See the usage of query params filter in [Query Params](https://github.com/txsoura/core/wiki/Query-Params)
