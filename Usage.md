@@ -9,3 +9,10 @@ interface Exchange{
    currency: Currency;
 }
 ```
+
+```typescript
+interface Currency{
+   id: number;
+   name: string; 
+}
+```
