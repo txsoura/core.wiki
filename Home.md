@@ -3,6 +3,27 @@ Welcome to the core wiki!
 > Core provides a simple repository pattern CRUD features for Rest API's
 
 1. Installation
-2. Configuration
+2. Usage 
 3. Translation
 4. Query params filters
+
+## Compatibility
+Use the correct version that corresponds to your Laravel installation as seen below:
+| Laravel version          | Core version     |
+| :-------------- | :------- | 
+| `7.*` | `7.*` | 
+
+
+## Translation
+
+The default language is the same one as you defined in your app, and has available `['en','pt','es']`. To change the language, you must make a request with a `Locale` header.
+
+*P.S:* This feature, allows you to change the entire app languange.
+
+```http
+GET /api/v1/addresses
+```
+
+| Header   | Type     | Value | Description                                                 |
+| :------- | :------- | :---- | :---------------------------------------------------------- |
+| `Locale` | `string` | pt    | This a option feature, you must provide `en` , `es` or `pt` |
