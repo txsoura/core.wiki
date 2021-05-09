@@ -1,4 +1,3 @@
-# Query Params
 > These features are available when getting all model data (only include, can be used on `find`)
 
 ## Model example
