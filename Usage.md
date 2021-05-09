@@ -1,18 +1,43 @@
-> Let's suppose that you want to create an `exchange` CRUD API 
+> Let's suppose that you want to create an `user` CRUD 
 
 ## Model example
 
 ```typescript
-interface Exchange{
+interface User{
    id: number;
-   value: number; 
-   currency: Currency;
+   name: string; 
+   profile: Profile;
 }
 ```
 
 ```typescript
-interface Currency{
+interface Profile{
    id: number;
-   name: string; 
+   birthdate: date; 
 }
+```
+As this library use repository pattern, to create a CRUD we should have the follow folder structure:
+```bash
+app
+|--Http
+|   |--Controllers
+|   |   |--UserController
+|   |
+|   |--Requests
+|   |   |--UserStoreRequest
+|   |   |--UserUpdateRequest
+|   |
+|   |--Resources
+|   |   |--UserResource
+|   
+|--Models
+|   |--User
+|   |--Profile
+|
+|--Respositories
+|   |--UserRespository
+|   
+|--Services
+    |--UserService
+
 ```
