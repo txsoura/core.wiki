@@ -2,10 +2,9 @@ Welcome to the core wiki!
 
 > Core provides a simple repository pattern CRUD features for Rest API's
 
-1. Installation
-2. Usage 
-3. Translation
-4. Query params filters
+1. [Installation](https://github.com/txsoura/core/wiki/Installation)
+2. [Usage](https://github.com/txsoura/core/wiki/Usage) 
+4. [Query params filters](https://github.com/txsoura/core/wiki/Query-Params)
 
 ## Compatibility
 Use the correct version that corresponds to your Laravel installation as seen below:
