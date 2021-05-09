@@ -154,10 +154,56 @@ class UserResource extends JsonResource
 
 ## Service example
 ```php
+<?php
+
+
+namespace App\Services;
+
+
+use App\Http\Requests\UserStoreRequest;
+use App\Http\Requests\UserUpdateRequest;
+use App\Models\User;
+use App\Repositories\UserRepository;
+use Txsoura\Core\Services\CoreService;
+use Txsoura\Core\Services\Traits\CRUDMethodsService;
+use Txsoura\Core\Services\Traits\SoftDeleteMethodsService;
+
+class UserService extends CoreService
+{
+    use CRUDMethodsService, SoftDeleteMethodsService;
+
+    protected $storeRequest = UserStoreRequest::class;
+    protected $updateRequest = UserUpdateRequest::class;
+
+    /**
+     * @var UserRepository
+     */
+    protected $repository;
+
+    /**
+     * UserService constructor.
+     * @param UserRepository $repository
+     */
+    public function __construct(UserRepository $repository)
+    {
+        $this->repository = $repository;
+    }
+
+    /**
+     * Model class for crud.
+     *
+     * @return string
+     */
+    protected function model(): string
+    {
+        return User::class;
+    }
+}
 
 ```
 
 ## Repository example
+```php
 <?php
 
 
@@ -209,7 +255,4 @@ class UserRepository extends CoreRepository
      */
     protected $allow_between_values = array();
 }
-
-```php
-
 ```
