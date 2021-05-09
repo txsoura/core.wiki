@@ -58,7 +58,7 @@ use Txsoura\Core\Http\Controllers\Traits\SoftDeleteMethodsController;
 class Usercontroller extends Controller
 {
     use CRUDMethodsController;
-    //use SoftDeleteMethodsController; when softDelete
+    use SoftDeleteMethodsController; //when softDelete
 
     /**
      * @var UserRepository
@@ -85,4 +85,41 @@ class Usercontroller extends Controller
     }
 }
 
+```
+
+## Request example
+```php
+<?php
+
+namespace App\Http\Requests;
+
+use Illuminate\Support\Str;
+use Txsoura\Core\Http\Requests\CoreRequest;
+
+class UserStoreRequest extends CoreRequest
+{
+    /**
+     * Prepare the data for validation.
+     *
+     * @return void
+     */
+    protected function prepareForValidation()
+    {
+        return $this->replace([
+            'name' => ucwords($this->name)
+        ]);
+    }
+
+    /**
+     * Get the validation rules that apply to the request.
+     *
+     * @return array
+     */
+    public function rules()
+    {
+        return [
+            'name' => 'required|string'
+        ];
+    }
+}
 ```
