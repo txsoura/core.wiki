@@ -223,31 +223,31 @@ class UserRepository extends CoreRepository
      * Allow model relations to use in include
      * @var array
      */
-    protected $possibleRelationships = [];
+    protected $possibleRelationships = ['profile'];
 
     /**
      * Allowed model columns to use in conditional query
      * @var array
      */
-    protected $allow_where = array();
+    protected $allow_where = array('name');
 
     /**
      * Allowed model columns to use in sort
      * @var array
      */
-    protected $allow_order = array();
+    protected $allow_order = array('name','created_at');
 
     /**
      * Allowed model columns to use in query search
      * @var array
      */
-    protected $allow_like = array();
+    protected $allow_like = array('name');
 
     /**
      * Allowed model columns to use in filter by date
      * @var array
      */
-    protected $allow_between_dates = array();
+    protected $allow_between_dates = array('created_at');
 
     /**
      * Allowed model columns to use in filter by value
@@ -256,3 +256,4 @@ class UserRepository extends CoreRepository
     protected $allow_between_values = array();
 }
 ```
+*P.S:* See the usage of query params filter in [Query Params]()
