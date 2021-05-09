@@ -1,4 +1,5 @@
-> These features are available when getting all model data (only include, can be used on `find`)
+> These features are available when getting all model data (only include, can be used on `find`).
+By default, you don't need to implement these features, just use them. 
 
 ## Model example
 
