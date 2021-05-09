@@ -257,3 +257,36 @@ class UserRepository extends CoreRepository
 }
 ```
 *P.S:* See the usage of query params filter in [Query Params](https://github.com/txsoura/core/wiki/Query-Params)
+
+## Routes example
+> Add the following routes, according to your need.
+
+## CRUD
+
+ Below is a table with base routes of APIs for a CRUD:
+
+| METHOD    | URI                   | NAME              |
+| --------- | --------------------- | ----------------- |
+| GET HEAD  | api/v1/users      | users.index   |
+| POST      | api/v1/users      | users.store   |
+| GET HEAD  | api/v1/users/{id} | users.show    |
+| PUT PATCH | api/v1/users/{id} | users.update  |
+| DELETE    | api/v1/users/{id} | users.destroy |
+
+
+## Soft Delete
+
+In some cases, generally, when the model in question is part of the main functionality of the system, we do not want to lose the model's activity trail so we prefer to work with * SOFT DELETE *, which consists of activating or deactivating the model. This practice is very common in the case of customers or products, in this case in addition to traditional methods, two more must be created, they are:
+
+| METHOD | URI                           | NAME              |
+| ------ | ----------------------------- | ----------------- |
+| DELETE    | api/v1/users/{id}/force | users.forceDestroy |
+| PUT    | api/v1/users/{id}/restore | users.restore |
+
+
+**Note**: In APIs that use SOFT DELETE by default, listings should only bring active models.
+
+In the case of APIS that choose to use SOFT DELETE, the API by default will only list active models and that is why two important filters that must be created are:
+
+- `?onlyTrashed=1`: return only deactivated models
+- `?withTrashed=1`: return models of all status (active and deactivated)
