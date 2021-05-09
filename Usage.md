@@ -1,1 +1,1 @@
-Configuration
+> Let's suppose that you want to create an `exchange` CRUD API 
