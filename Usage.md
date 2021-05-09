@@ -151,3 +151,65 @@ class UserResource extends JsonResource
 }
 
 ```
+
+## Service example
+```php
+
+```
+
+## Repository example
+<?php
+
+
+namespace App\Repositories;
+
+use App\Models\User;
+use Txsoura\Core\Repositories\CoreRepository;
+
+class UserRepository extends CoreRepository
+{
+    protected function model(): string
+    {
+        return User::class;
+    }
+
+    /**
+     * Allow model relations to use in include
+     * @var array
+     */
+    protected $possibleRelationships = [];
+
+    /**
+     * Allowed model columns to use in conditional query
+     * @var array
+     */
+    protected $allow_where = array();
+
+    /**
+     * Allowed model columns to use in sort
+     * @var array
+     */
+    protected $allow_order = array();
+
+    /**
+     * Allowed model columns to use in query search
+     * @var array
+     */
+    protected $allow_like = array();
+
+    /**
+     * Allowed model columns to use in filter by date
+     * @var array
+     */
+    protected $allow_between_dates = array();
+
+    /**
+     * Allowed model columns to use in filter by value
+     * @var array
+     */
+    protected $allow_between_values = array();
+}
+
+```php
+
+```
