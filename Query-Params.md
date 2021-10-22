@@ -74,6 +74,33 @@ select * from model where categoria_id = 3
 ```
 
 
+## Soft Delete
+> These features are available when your model has soft delete column `deleted_at`.
+
+### With Trashed
+
+Example: `?withTrased=1` 
+
+This option will get all your model registers with the deleted ones:
+
+```sql
+select * from model
+```
+
+### Only Trashed
+
+
+
+Example: `?onlyTrased=1` 
+
+This option will get your model deleted registers:
+
+```sql
+select * from model where deleted_at != null
+```
+
+`PS:` You cannot use  both at the same time, use one by time.
+
 
 ## Sort 
 
