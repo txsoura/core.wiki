@@ -7,7 +7,7 @@ By default, you don't need to implement these features, just use them.
 interface Post{
    id: number;
    title: string; 
-   conten: string;
+   content: string;
    rating: number; 
    updated_at:string
    created_at:string;    
@@ -34,11 +34,11 @@ More than one include can be combined using the comma `(,)` to separate
 **P.S**: Remember that whenever the include is in the singular, it will be a simple object, when in the plural an array of objects will be passed.
 <br/>
 
-## Query search
+## Query Search
 
 Example: `?q=a`
 
-They will make queries with operator * like * in several columns of the entity, in the case above, it would generate the following query in sql:
+They will make queries with the operator * like * in several columns of the entity, in the case above, it would generate the following query in sql:
 
 ```sql
 select * from title like “%a%” OR content like “%a%”
@@ -67,7 +67,7 @@ Example: `?categoria_id=1`
 
 To filter the list by other related models, usually represented by model_id or models_ids, for example, to filter a list and models by category.
 
-Remember that whenever the parameter in question is in the singular, you should receive only one id, and when in the plural you will receive an array of ids.
+Remember that whenever the parameter in question is in the singular, you should receive only one id, and when in the plural you will receive an array of IDs.
 
 ```sql
 select * from model where categoria_id = 3
@@ -75,11 +75,11 @@ select * from model where categoria_id = 3
 
 
 ## Soft Delete
-> These features are available when your model has soft delete column `deleted_at`.
+> These features are available when your model has a soft delete column `deleted_at`.
 
 ### With Trashed
 
-Example: `?withTrased=1` 
+Example: `?withTrashed=1` 
 
 This option will get all your model registers with the deleted ones:
 
@@ -91,7 +91,7 @@ select * from model
 
 
 
-Example: `?onlyTrased=1` 
+Example: `?onlyTrashed=1` 
 
 This option will get your model deleted registers:
 
@@ -99,7 +99,7 @@ This option will get your model deleted registers:
 select * from model where deleted_at != null
 ```
 
-`PS:` You cannot use  both at the same time, use one by time.
+`PS:` You cannot use both at the same time, use one by time.
 
 
 ## Sort 
