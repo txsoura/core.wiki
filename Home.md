@@ -37,4 +37,7 @@ All exceptions below have been treated by core, you should only extend `CoreHand
 - `InvalidSignatureException`;
 - `MethodNotAllowedHttpException`;
 - `NotFoundHttpException`;
+- `ThrottleRequestsException`;
+- `AccessDeniedHttpException`;
+- `UnauthorizedHttpException`;
 - `RouteNotFoundException`.
