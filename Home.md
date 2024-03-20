@@ -16,7 +16,7 @@ Use the correct version that corresponds to your Laravel installation as seen be
 
 ## Translation
 
-The default language is the same one as you defined in your app, and has available `['en','pt','es']`. To change the language, you must make a request with a `Locale` header.
+The default language is the same one you defined in your app, and has available `['en','pt','es']`. To change the language, you must request with a `Locale` header.
 
 *P.S:* This feature, allows you to change the entire app language.
 
@@ -26,12 +26,12 @@ GET /api/v1/addresses
 
 | Header   | Type     | Value | Description                                                 |
 | :------- | :------- | :---- | :---------------------------------------------------------- |
-| `Locale` | `string` | pt    | This a option feature, you must provide `en` , `es` or `pt` |
+| `Locale` | `string` | pt    | This an option feature, you must provide `en`, `es`, or `pt` |
 
 
 ## Exceptions
 
-All exceptions below has been treated by core, you should only extend `CoreHandler` in the exception handler to solve:
+All exceptions below have been treated by core, you should only extend `CoreHandler` in the exception handler to solve:
 - `ModelNotFoundException`;
 - `RelationNotFoundException`;
 - `InvalidSignatureException`;
