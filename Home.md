@@ -11,6 +11,7 @@ Use the correct version that corresponds to your Laravel installation as seen be
 | Laravel version          | Core version     |
 | :-------------- | :------- | 
 | `7.*` | `7.*` | 
+| `8.*` | `7.*` | 
 
 
 ## Translation
