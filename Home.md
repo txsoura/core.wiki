@@ -4,7 +4,8 @@ Welcome to the core wiki!
 
 1. [Installation](https://github.com/txsoura/core/wiki/Installation)
 2. [Usage](https://github.com/txsoura/core/wiki/Usage) 
-4. [Query params filters](https://github.com/txsoura/core/wiki/Query-Params)
+3. [Query params filters](https://github.com/txsoura/core/wiki/Query-Params)
+4. [Exceptions Handler](https://github.com/txsoura/core/wiki/Exceptions-Handler)
 
 ## Compatibility
 Use the correct version that corresponds to your Laravel installation as seen below:
@@ -26,18 +27,7 @@ GET /api/v1/addresses
 
 | Header   | Type     | Value | Description                                                 |
 | :------- | :------- | :---- | :---------------------------------------------------------- |
-| `Locale` | `string` | pt    | This an option feature, you must provide `en`, `es`, or `pt` |
+| `Locale` | `string` | pt    | This is an option feature, you must provide `en`, `es`, or `pt` |
 
 
-## Exceptions
 
-All exceptions below have been treated by core, you should only extend `CoreHandler` in the exception handler to solve:
-- `ModelNotFoundException`;
-- `RelationNotFoundException`;
-- `InvalidSignatureException`;
-- `MethodNotAllowedHttpException`;
-- `NotFoundHttpException`;
-- `ThrottleRequestsException`;
-- `AccessDeniedHttpException`;
-- `UnauthorizedHttpException`;
-- `RouteNotFoundException`.
