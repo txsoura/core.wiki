@@ -1,3 +1,4 @@
+> The exceptions handler is only available to laravel 7+ and 9- versions
 
 ## Handler class
 
