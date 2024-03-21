@@ -27,7 +27,8 @@ class Handler extends CoreHandler
 
 ### Exceptions
 
-All exceptions below have been treated by core, you should only extend `CoreHandler` in the exception handler to solve:
+The error messages will come in the language based on the locale from translations, in which only `en`, `pt`, and `es` are available.
+All exceptions below have been treated by core, you should only extend `CoreHandler` on `Handler.class` as shown in the previous example.
 - `ModelNotFoundException`;
 - `RelationNotFoundException`;
 - `InvalidSignatureException`;
