@@ -1,3 +1,4 @@
+> The exceptions handler doesn't work in laravel 10+ versions
 
 ## Handler class
 
