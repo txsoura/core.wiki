@@ -1,16 +1,5 @@
-## Exceptions
 
-All exceptions below have been treated by core, you should only extend `CoreHandler` in the exception handler to solve:
-- `ModelNotFoundException`;
-- `RelationNotFoundException`;
-- `InvalidSignatureException`;
-- `MethodNotAllowedHttpException`;
-- `NotFoundHttpException`;
-- `ThrottleRequestsException`;
-- `AccessDeniedHttpException`;
-- `UnauthorizedHttpException`;
-- `RouteNotFoundException`.
-
+## Handler class
 
 Bellow the example, of how your Exception handler needs to look like:
 ```php
@@ -35,3 +24,16 @@ class Handler extends CoreHandler
 }
 
 ```
+
+### Exceptions
+
+All exceptions below have been treated by core, you should only extend `CoreHandler` in the exception handler to solve:
+- `ModelNotFoundException`;
+- `RelationNotFoundException`;
+- `InvalidSignatureException`;
+- `MethodNotAllowedHttpException`;
+- `NotFoundHttpException`;
+- `ThrottleRequestsException`;
+- `AccessDeniedHttpException`;
+- `UnauthorizedHttpException`;
+- `RouteNotFoundException`.
