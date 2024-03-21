@@ -13,6 +13,8 @@ Use the correct version that corresponds to your Laravel installation as seen be
 | :-------------- | :------- | 
 | `7.*` | `7.*` | 
 | `8.*` | `7.*` | 
+| `9.*` | `7.*` | 
+| `10.*` | `7.*` | 
 
 
 ## Translation
