@@ -10,7 +10,7 @@ You can install the package via composer:
 composer require txsoura/core
 ```
 
-Once this has finished, you will need to add the service provider to the `providers` array in your app.php config as follows:
+Once this installation has finished, you will need to add the service provider to the `providers` array in your app.php config as follows:
 ```php
-Txsoura\\Core\\Providers\\CoreServiceProvider
+Txsoura\Core\Providers\CoreServiceProvider
 ```
