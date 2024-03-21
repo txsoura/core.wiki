@@ -11,6 +11,7 @@ All exceptions below have been treated by core, you should only extend `CoreHand
 - `UnauthorizedHttpException`;
 - `RouteNotFoundException`.
 
+
 Bellow the example, of how your Exception handler needs to look like:
 ```php
 <?php
